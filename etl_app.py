@@ -22,7 +22,7 @@ st.markdown("""
 # ─────────────────────────────────────────────
 #  TÍTULO PRINCIPAL
 # ─────────────────────────────────────────────
-st.markdown('<p class="main-title">🚀 Simulación ETL: Empresa de Retail "Eleana S.A.C."</p>', unsafe_allow_html=True)
+st.markdown('<p class="main-title">🚀 Simulación ETL: Empresa de Retail "CORPORACION MAFER S.A.C."</p>', unsafe_allow_html=True)
 st.markdown('<p class="subtitle">Ejemplo práctico para el curso "Business Intelligence & Business Analytics". Observa cómo fluyen los datos desde los sistemas transaccionales hasta la toma de decisiones.</p>', unsafe_allow_html=True)
 
 # ─────────────────────────────────────────────
